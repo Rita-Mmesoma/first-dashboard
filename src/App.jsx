@@ -1,0 +1,40 @@
+import './App.css'
+import Header from './components/header/Header'
+import Sidebar from './components/sidebar/Sidebar'
+
+import Dashboard from './components/dashboard/Dashboard'
+import { Route, Routes } from 'react-router-dom'
+import Products from './components/product/Products'
+import Categories from './components/categories/Categories'
+import Customers from './components/customers/Customers'
+import Inventory from './components/inventory/Inventory'
+import Reports from './components/repots/Reports'
+import Setting from './components/setting/Setting'
+
+
+function App() {
+
+  return (
+    <div className="flex bg-amber-50 w-[100%] h-[100vh]">  
+      <div className='md:w-[18%] h-[100vvh] hidden md:block'>
+        <Sidebar />
+      </div>
+      <div className='md:w-[82%] w-full overflow-y-auto '>
+        <div>
+          <Header />
+        </div>
+        <Routes>
+          <Route path='/' element={<Dashboard />} />
+          <Route path='/products' element={<Products />} />
+          <Route path='/categories' element={<Categories />} />
+          <Route path='/customers' element={<Customers />} />
+          <Route path='/inventory' element={<Inventory />} />
+          <Route path='/reports' element={<Reports />} />
+          <Route path='/setting' element={<Setting />} />
+        </Routes>
+      </div >
+    </div>
+  )
+}
+
+export default App

@@ -1,0 +1,14 @@
+@import "tailwindcss";
+.list{
+    display: flex;
+    width: 100%;
+    cursor: pointer;
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+    padding-top: 0.75rem;
+    padding-bottom: 0.75rem;
+}
+.list:hover{
+    background: white;
+    color: #008235;
+}
