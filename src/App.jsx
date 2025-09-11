@@ -10,18 +10,24 @@ import Customers from './components/customers/Customers'
 import Inventory from './components/inventory/Inventory'
 import Reports from './components/repots/Reports'
 import Setting from './components/setting/Setting'
-
+import { useState } from 'react'
 
 function App() {
 
+  const [openSidebar, setOpenSidebar] = useState(false)
+
+  const showSidebar = () => {
+    setOpenSidebar(!openSidebar)
+  }
+
   return (
     <div className="flex bg-amber-50 w-[100%] h-[100vh]">  
-      <div className='md:w-[18%] h-[100vvh] hidden md:block'>
-        <Sidebar />
+      <div className={`md:w-[18%] h-[100vvh]  md:block ${openSidebar ? 'block' : 'hidden'} `}>
+        <Sidebar showSidebar={showSidebar} />
       </div>
       <div className='md:w-[82%] w-full overflow-y-auto '>
         <div>
-          <Header />
+          <Header showSidebar={showSidebar} />
         </div>
         <Routes>
           <Route path='/' element={<Dashboard />} />
