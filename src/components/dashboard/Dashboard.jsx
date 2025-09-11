@@ -10,7 +10,7 @@ import Card from "../card/Card"
 
 const Dashboard = () => {
   return (
-    <div>
+    <div className="w-full">
       <h3 className='p-3 text-green-700 font-bold'>DASHBOARD</h3>
         <div className='grid md:grid-cols-2 p-3 lg:grid-cols-4 gap-2'>
           <Card name='PRODUCTS' num='250' icon={<BsFillArchiveFill />} />

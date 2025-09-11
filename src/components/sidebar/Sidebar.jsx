@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom'
 
 const Sidebar = ({showSidebar}) => {
   return (
-    <div className='bg-green-700/85 md:bg-green-700 h-[100vh] text-white fixed lg:relative shadow-2xl w-full'>
+    <div className='bg-green-700/85 md:bg-green-700 h-[100vh] text-white  shadow-2xl w-full'>
       <div className='w-[100%] flex justify-between p-3'>
         <h2 className='text-2xl'>Read</h2>
         <h2 className='text-2xl text-red-600 font-bold md:hidden cursor-pointer' onClick={showSidebar}>X</h2>

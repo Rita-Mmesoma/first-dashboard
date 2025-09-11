@@ -22,10 +22,10 @@ function App() {
 
   return (
     <div className="flex bg-amber-50 w-[100%] h-[100vh]">  
-      <div className={`md:w-[18%] h-[100vvh]  md:block ${openSidebar ? 'block' : 'hidden'} `}>
+      <div className={`w-full md:w-[18%] h-[100vh]  md:block ${openSidebar ? 'block' : 'hidden'} md:relative fixed `}>
         <Sidebar showSidebar={showSidebar} />
       </div>
-      <div className='md:w-[82%] w-full overflow-y-auto '>
+      <div className=' w-full md:w-[82%] overflow-y-auto '>
         <div>
           <Header showSidebar={showSidebar} />
         </div>

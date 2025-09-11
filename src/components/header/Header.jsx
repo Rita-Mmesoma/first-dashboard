@@ -3,7 +3,7 @@ import { BsFillBellFill, BsFillEnvelopeFill, BsJustify, BsPersonCircle, BsSearch
 const Header = ({showSidebar}) => {
 
   return (
-    <div className="flex bg-green-600 h-[6vh] justify-between items-center text-white z-999">
+    <div className="flex bg-green-600 h-[8vh] justify-between items-center text-white z-999 top-0">
       <div className="md:hidden block cursor-pointer m-5">
         <BsJustify onClick={showSidebar} />
       </div>
